@@ -1,13 +1,14 @@
 # LAN-Link
-Connect and message people on the same local network.
-Works On Linux and Windows 
+Connect, message and call people on the same local network or join a room of freinds and talk/chat through 1 python file!
+Works On Linux and Windows.
+
 
 <img width="956" height="1078" alt="image" src="https://github.com/user-attachments/assets/ede7a16e-5019-4985-b109-eb886013329e" />
 
 
 
 
-New and improved version 3.6.4 bring many new fetures that were missing from the older V1 and V2 LAN-Link including:
+New and improved version 3.6.5 bring many new fetures that were missing from the older V1 and V2 LAN-Link including:
 
 New message bar:
 
