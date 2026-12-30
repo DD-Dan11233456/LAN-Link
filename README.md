@@ -58,3 +58,13 @@ Live voice mode:
 
 <img width="427" height="502" alt="image" src="https://github.com/user-attachments/assets/72f3b840-9f5e-4647-b8fc-c156afc50357" />
 
+Large amounts of settings available:
+
+<img width="505" height="602" alt="image" src="https://github.com/user-attachments/assets/ef54f001-4dda-434c-8137-c1de32db1043" />
+
+
+
+
+
+
+And much more will happen and be fixed or improved.
