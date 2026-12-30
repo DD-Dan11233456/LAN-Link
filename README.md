@@ -25,6 +25,11 @@ Games:
 
 <img width="124" height="164" alt="image" src="https://github.com/user-attachments/assets/660d3764-4fc2-4dcf-a6b4-461679aa9557" />
 
+<img width="883" height="561" alt="image" src="https://github.com/user-attachments/assets/94a2ccbc-1ba7-496a-ab47-5c3688406b25" />
+
+<img width="823" height="600" alt="image" src="https://github.com/user-attachments/assets/c8f8e7b7-e4f3-472e-86fa-547951e884b4" />
+
+
 Group Chats:
 
 <img width="858" height="523" alt="image" src="https://github.com/user-attachments/assets/592883ba-44f9-452c-bf7e-0848f547dcf0" />
@@ -37,7 +42,7 @@ Voice / MP3 support:
 
 <img width="540" height="27" alt="image" src="https://github.com/user-attachments/assets/e6fa6c8b-7cb6-4f95-a276-9704f3452a52" />
 
-Large section of tools:
+Tools:
 
 <img width="161" height="94" alt="image" src="https://github.com/user-attachments/assets/04cc826c-1d6b-41bf-a841-dfbfdc3755b0" />
 
@@ -45,4 +50,11 @@ Addons page (for modules for python):
 
 <img width="498" height="376" alt="image" src="https://github.com/user-attachments/assets/382c598d-a1d3-4cdc-b5d2-7b90c6f69472" />
 
+Group or personal whitebord:
+
+<img width="801" height="705" alt="image" src="https://github.com/user-attachments/assets/6f4f9922-c8a8-46b7-aecd-3faf02e0c8b1" />
+
+Live voice mode:
+
+<img width="427" height="502" alt="image" src="https://github.com/user-attachments/assets/72f3b840-9f5e-4647-b8fc-c156afc50357" />
 
